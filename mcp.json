@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vernot": {
+      "url": "https://api.vernot.dev/mcp"
+    },
+    "vernot-local": {
+      "command": "npx",
+      "args": ["-y", "@vernotprotocol/mcp"]
+    }
+  }
+}
